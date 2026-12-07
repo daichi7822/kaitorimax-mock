@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title></title>
+  <!-- bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-giJF6kkoqNQ00vy+HMDP7azOuL0xtbfIcaT9wjKHr8RbDVddVHyTfAAsrekwKmP1" crossorigin="anonymous">
+  <!-- jquery -->
+  <script src="https://code.jquery.com/jquery.min.js"></script>
+  <!-- JS -->
+  <script src="./js/main.js"></script>
+  <!-- css -->
+  <link rel="stylesheet" href="./css/style.css">
+  <!-- font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sawarabi+Mincho&display=swap" rel="stylesheet">
+</head>
+<body>
+<div style="background:#222;color:#fff;text-align:center;padding:10px 12px;font-size:13px;line-height:1.7;position:relative;z-index:9999;">※ 本サイトは画面モック（フロントエンドのみ）です。購入・お問い合わせ・予約等の実処理は行われません。</div>
+  <header>
+    <div class="logo">
+      <img src="./img/logo.png" alt="">
+      <p>即日現金化<br>ローン中・金融車</p>
+    </div>
+    <div class="l-header">
+      <h1>即日即金化可能</h1>
+      <div class="icons">
+        <a href="tel:0120429575">
+          <img src="./img/ico_tel.svg" alt="">
+        </a>
+        <a href="https://lin.ee/frrxBMK">
+          <img src="./img/ico_line.svg" alt="">
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <div class="LineBtn" id="linebtn">
+    <div class="btn-box">
+      <span class="Btn"></span>
+    </div>
+    <a href="https://lin.ee/frrxBMK">
+      <img src="./img/LinePickUp.png" alt="" class="image">
+    </a>
+  </div>
+
+  <div class="top-images">
+    <img src="./img/hero-img.png" alt="" class="sp-img">
+    <img src="./img/hero-img_pc.png" alt="" class="pc-img">
+    <img src="./img/Expensive-purchase.png" alt="">
+    <a href="https://lin.ee/frrxBMK">
+      <img src="./img/topSellPhoto_hero.png" alt="">
+    </a>
+  </div>
+
+  <div class="examples">
+    <h1>\ ローン車をどこよりも高額査定!! /</h1>
+    <h2>車種別買取例</h2>
+    <ul>
+      <li>
+        <div class="title">
+          <h1>メルセデスベンツ</h1>
+          <h2>S550 ロングAMG</h2>
+        </div>
+        <dl class="contents">
+          <dt>年式</dt>
+          <dd>2014(H26)年式</dd>
+          <dt>走行距離</dt>
+          <dd>48000km</dd>
+          <dt>中古相場</dt>
+          <dd>450〜520万円</dd>
+        </dl>
+        <div class="car-img">
+          <img src="./img/topBuyList_img_car01.png" alt="">
+        </div>
+        <dl class="price">
+          <dt>当社</dt>
+          <dd>225万円</dd>
+          <dt>A社</dt>
+          <dd>195万円</dd>
+          <dt>B社</dt>
+          <dd>175万円</dd>
+        </dl>
+      </li>
+      <li>
+        <div class="title">
+          <h1>アルファード</h1>
+          <h2>SCパッケージ</h2>
+        </div>
+        <dl class="contents">
+          <img src="./img/Batch.png" alt="" class="batch">
+          <dt>年式</dt>
+          <dd>2019(H31)年式</dd>
+          <dt>走行距離</dt>
+          <dd>35000km</dd>
+          <dt>中古相場</dt>
+          <dd>460〜520万円</dd>
+        </dl>
+        <div class="car-img">
+          <img src="./img/topBuyList_img_car02.png" alt="">
+        </div>        
+        <dl class="price">
+          <dt>当社</dt>
+          <dd>230万円</dd>
+          <dt>A社</dt>
+          <dd>200万円</dd>
+          <dt>B社</dt>
+          <dd>180万円</dd>
+        </dl>
+      </li>
+      <li>
+        <div class="title">
+          <h1>マセラティ</h1>
+          <h2>ギブリ</h2>
+        </div>
+        <dl class="contents">
+          <dt>年式</dt>
+          <dd>2019(H31)年式</dd>
+          <dt>走行距離</dt>
+          <dd>15000km</dd>
+          <dt>中古相場</dt>
+          <dd>750～800万円</dd>
+        </dl>
+        <div class="car-img">
+          <img src="./img/topBuyList_img_car03.png" alt="">
+        </div>
+        <dl class="price">
+          <dt>当社</dt>
+          <dd>375万円</dd>
+          <dt>A社</dt>
+          <dd>320万円</dd>
+          <dt>B社</dt>
+          <dd>280万円</dd>
+        </dl>
+      </li>
+      <li>
+        <div class="title">
+          <h1>ヴェルファイア</h1>
+          <h2>ZGエディション</h2>
+        </div>
+        <dl class="contents">
+          <img src="./img/Batch.png" alt="" class="batch">
+          <dt>年式</dt>
+          <dd>2020(R02)年式</dd>
+          <dt>走行距離</dt>
+          <dd>8000km</dd>
+          <dt>中古相場</dt>
+          <dd>450～500万円</dd>
+        </dl>
+        <div class="car-img">
+          <img src="./img/topBuyList_img_car04.png" alt="">
+        </div>
+        <dl class="price">
+          <dt>当社</dt>
+          <dd>225万円</dd>
+          <dt>A社</dt>
+          <dd>190万円</dd>
+          <dt>B社</dt>
+          <dd>175万円</dd>
+        </dl>
+      </li>
+      <li>
+        <div class="title">
+          <h1>プリウス</h1>
+          <h2>A プレミアムツーリングs</h2>
+        </div>
+        <dl class="contents">
+          <img src="./img/Batch.png" alt="" class="batch">
+          <dt>年式</dt>
+          <dd>2020(R02)年式</dd>
+          <dt>走行距離</dt>
+          <dd>17000km</dd>
+          <dt>中古相場</dt>
+          <dd>250～300万円</dd>
+        </dl>
+        <div class="car-img">
+          <img src="./img/topBuyList_img_car05.png" alt="">
+        </div>
+        <dl class="price">
+          <dt>当社</dt>
+          <dd>125万円</dd>
+          <dt>A社</dt>
+          <dd>100万円</dd>
+          <dt>B社</dt>
+          <dd>90万円</dd>
+        </dl>
+      </li>
+      <li>
+        <div class="title">
+          <h1>ハイエース</h1>
+          <h2>ディーゼル ダークプライム</h2>
+        </div>
+        <dl class="contents">
+          <img src="./img/Batch.png" alt="" class="batch">
+          <dt>年式</dt>
+          <dd>2020(R02)年式</dd>
+          <dt>走行距離</dt>
+          <dd>35000km</dd>
+          <dt>中古相場</dt>
+          <dd>350～400万円</dd>
+        </dl>
+        <div class="car-img">
+          <img src="./img/topBuyList_img_car06.png" alt="">
+        </div>
+        <dl class="price">
+          <dt>当社</dt>
+          <dd>175万円</dd>
+          <dt>A社</dt>
+          <dd>155万円</dd>
+          <dt>B社</dt>
+          <dd>140万円</dd>
+        </dl>
+      </li>
+    </ul>
+  </div>
+
+  <div class="line">
+    <a href="https://lin.ee/frrxBMK">
+      <img src="./img/topSellPhoto_hero.png" alt="">
+    </a>
+    <div class="first">
+      <div class="var">
+        <div class="step">
+          <img src="./img/topSellPhoto_ico_step1.svg" alt="">
+        </div>
+        <div class="text">
+          <h1>事前にお車と車検証の画像を送りください</h1>
+          <h2>【フロント】【リア】【内装】【車検証】の4種類の画像を送りください</h2>
+        </div>
+      </div>
+      <div class="images">
+        <div>
+          <img src="./img/topSellPhoto_img_car01.png" alt="">
+          <h1>フロント画像【斜め】</h1>
+        </div>
+        <div>
+          <img src="./img/topSellPhoto_img_car02.png" alt="">
+          <h1>リア画像【斜め】</h1>
+        </div>
+        <div>
+          <img src="./img/topSellPhoto_img_car03.png" alt="">
+          <h1>内装</h1>
+        </div>
+        <div>
+          <img src="./img/topSellPhoto_img_car04.png" alt="">
+          <h1>車検証</h1>
+        </div>
+      </div>
+    </div>
+
+    <div class="second">
+      <div class="var">
+        <div class="step">
+          <img src="./img/topSellPhoto_ico_step1.svg" alt="">
+        </div>
+        <div class="text">
+          <h1>「高価買取MAX」を友だち登録</h1>
+          <h2>LINEの「友だち追加」から「QRコード」又は「電話番号」で登録してください</h2>
+        </div>
+      </div>
+      <a href="https://lin.ee/frrxBMK">
+        <img src="./img/img_lineBtn.png" alt="">
+      </a>
+    </div>
+
+    <div class="third">
+      <div class="var">
+        <div class="step">
+          <img src="./img/topSellPhoto_ico_step1.svg" alt="">
+        </div>
+        <div class="text">
+          <h1>お車とお客様の情報をお伝えください</h1>
+        </div>
+      </div>
+      <ul>
+        <li>
+          <img src="./img/topSellPhoto_img_checkbox.png" alt="">
+          <h1>氏名</h1>
+        </li>
+        <li>
+          <img src="./img/topSellPhoto_img_checkbox.png" alt="">
+          <h1>ナンバー</h1>
+        </li>
+        <li>
+          <img src="./img/topSellPhoto_img_checkbox.png" alt="">
+          <h1>電話番号</h1>
+        </li>
+        <li>
+          <img src="./img/topSellPhoto_img_checkbox.png" alt="">
+          <h1>カラー</h1>
+        </li>
+        <li>
+          <img src="./img/topSellPhoto_img_checkbox.png" alt="">
+          <h1>グレード</h1>
+        </li>
+        <li>
+          <img src="./img/topSellPhoto_img_checkbox.png" alt="">
+          <h1>走行距離</h1>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="sistem">
+    <a href="tel:0120429575">
+      <img src="./img/img_telBtn.png" alt="">
+    </a>
+    <p><span class="red">※お電話が繋がらない場合はLINEでメッセージを送信してください。</span></p>
+    <h1>独自の高価買取システム</h1>
+    <ul>
+      <li><img src="./img/topSellPhoto_img_checkbox.png" alt=""><h1><span>ローン中の車両</span>でも高価買取ができます</h1></li>
+      <li><img src="./img/topSellPhoto_img_checkbox.png" alt=""><h1><span>法人車両、リース車両</span>でも高価買取ができます</h1></li>
+      <li><img src="./img/topSellPhoto_img_checkbox.png" alt=""><h1><span>即日</span>でも高価買取ができます</h1></li>
+      <li><img src="./img/topSellPhoto_img_checkbox.png" alt=""><h1><span>キズ有り、事故車</span>でも高価買取ができます</h1></li>
+    </ul>
+    <div class="detail">
+      <h1>ローン中・金融車の買取専門店</h1>
+      <p>当社では、ローンの残債が残っている車両でも高価買取が可能です。専門スタッフが、現地に直行し最短で即日での取引が可能となります。<br>
+      車両の見積り、査定は無料となりますので、お気軽にお問い合わせください。</p>
+    </div>
+    <h1>買取までの流れ</h1>
+    <div class="step-second">
+      <div class="first">
+        <h1><span>STEP.1</span> お問い合わせ(無料相談)</h1>
+        <p>お電話、LINEでお問い合わせ下さい。<br>
+        お車の詳細をお伺いして、査定金額をお伝えします。</p>
+      </div>
+      <div class="second">
+        <h1><span>STEP.2</span> 出張・打ち合わせ</h1>
+        <p>お問い合わせ時にお話しがまとまれば、車両の有る所に当社スタッフがお伺いします。<br>
+        お車のチェックを行い、お車の引き取りと同時に現金をお渡ししてお取引完了となります。</p>
+        
+      </div>
+      <div class="third">
+        <h1><span>STEP.3</span> 必要書類</h1>
+        <ul>
+          <li>○車検証</li>
+          <li>○自賠責保険証</li>
+          <li>○本年度納税証明証</li>
+          <li>○リサイクル券</li>
+        </ul>
+        <ul>
+          <li>★使用者様の印鑑証明証</li>
+          <li>★使用者様の実印</li>
+          <li>★使用者様の運転免許証コピー</li>
+        </ul>
+        <ul>
+          <li>◉お車キー</li>
+          <li>◉取扱説明書</li>
+          <li>◉保証書</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="question">
+    <h2>Q&A</h2>
+    <div class="contents">
+      <h1>Q.金融車とは？</h1>
+      <p>A.金融車とは、ローン中で車を購入された方が、ローン完済前に売り出された車両の事を指します。
+      車検証上では、所有者は信販会社やローン会社となり使用者は購入した前の持ち主様になっております。</p>
+    </div>
+    <div class="contents">
+      <h1>Q.ローン中でも、車を売る事は出来る？</h1>
+      <p>A. ローン中でも、車両の買取は可能です。金融車自体の売買は法的に問題はありません。車の前の持ち主がローンを完済するまでは、所有権を変更する事が出来ない状態なだけです。
+      ローン完済後は、名義変更が可能になるので、金融車が正規車となります。。</p>
+    </div>
+  </div>
+
+  <div class="overview">
+    <h1>概要</h1>
+    <dl>
+      <dt>屋号</dt>
+      <dd>高価買取MAX</dd>
+    </dl>
+    <dl>
+      <dt>住所</dt>
+      <dd>東京都品川区高輪4-7</dd>
+      </dl>
+      <dl>
+      <dt>電話番号</dt>
+      <dd>0120-429-575</dd>
+    </dl>
+  </div>
+
+  <footer></footer>
+
+<script>document.addEventListener("submit",function(e){e.preventDefault();},true);</script></body>
